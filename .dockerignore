@@ -1,0 +1,19 @@
+# Never bake secrets into the image -- pass them at `docker run` time
+
+# instead (see the run command below).
+
+.env
+
+# Python
+
+**pycache**/ \*.pyc .venv/ venv/
+
+# Local runtime state -- these should come from volumes/bind mounts at
+
+# run time, not be copied in at build time.
+
+chatbot.db llm_cache.db tool_cache/ faiss_index/
+
+# VCS / editor / misc
+
+.git/ .gitignore .vscode/ .idea/ README.md LICENSE

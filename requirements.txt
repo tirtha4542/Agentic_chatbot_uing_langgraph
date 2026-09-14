@@ -1,0 +1,30 @@
+# --- UI ---------------------------------------------------------------
+streamlit>=1.40          # >=1.40 required for chat_input(accept_file=...)
+
+# --- LangChain / LangGraph core ----------------------------------------
+langchain-core
+langchain-community       # SQLiteCache, PyPDFLoader, FAISS wrapper
+langchain-groq             # ChatGroq
+langchain-huggingface      # HuggingFaceEmbeddings
+langchain-text-splitters   # RecursiveCharacterTextSplitter
+langgraph
+langgraph-checkpoint-sqlite  # SqliteSaver (separate package from core langgraph)
+
+# --- LLM provider --------------------------------------------------------
+groq                      # BadRequestError / RateLimitError used directly
+
+# --- Tools -----------------------------------------------------------
+tavily-python              # TavilyClient (web search tool)
+requests                   # Alpha Vantage / OpenWeatherMap HTTP calls
+
+# --- RAG (PDF -> embeddings -> FAISS) -----------------------------------
+pypdf                       # backs PyPDFLoader
+faiss-cpu                   # vector store backend
+sentence-transformers       # backs HuggingFaceEmbeddings model
+
+# --- Caching ------------------------------------------------------------
+diskcache                   # tool-output cache
+tiktoken                    # token counting for trim_messages
+
+# --- Config ---------------------------------------------------------
+python-dotenv

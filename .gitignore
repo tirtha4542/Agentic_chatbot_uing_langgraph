@@ -1,0 +1,27 @@
+# --- Secrets ---------------------------------------------------------
+# API keys (Groq, Tavily, Alpha Vantage, OpenWeatherMap) live here --
+# never commit this.
+.env
+
+# --- Python ------------------------------------------------------------
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# --- Local data / generated state --------------------------------------
+# All of these are created at runtime and are either regenerable or
+# contain user-specific data (chat history, uploaded PDFs) that shouldn't
+# be shared via the repo.
+chatbot.db          # SqliteSaver thread/conversation history
+llm_cache.db         # cached LLM responses
+tool_cache/           # cached search/stock/weather tool results
+faiss_index/           # embeddings index built from uploaded PDFs
+
+# --- Editor / OS ------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
