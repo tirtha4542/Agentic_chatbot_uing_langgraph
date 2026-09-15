@@ -1,7 +1,6 @@
 # --- Secrets ---------------------------------------------------------
 # API keys (Groq, Tavily, Alpha Vantage, OpenWeatherMap) live here --
 # never commit this.
-.env
 
 # --- Python ------------------------------------------------------------
 __pycache__/
@@ -21,7 +20,11 @@ tool_cache/           # cached search/stock/weather tool results
 faiss_index/           # embeddings index built from uploaded PDFs
 
 # --- Editor / OS ------------------------------------------------------
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules

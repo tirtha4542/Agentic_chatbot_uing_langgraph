@@ -45,6 +45,8 @@ from langchain_core.messages import AIMessage, HumanMessage
 from langgraph.types import Command
 from backend import chatBot, conn, add_pdf_to_index
 
+import utils.transport
+import utils.session
 # Friendly labels for tool-call announcements, keyed by the tool's actual
 # name (as bound to the LLM / seen in ToolMessage.name). Falls back to the
 # raw tool name for anything not listed here, so adding a new tool in
